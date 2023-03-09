@@ -4,6 +4,9 @@
 #### 1. component
 - 가장 공통으로 재사용할 수 있는 기본 컴포넌트를 정의하고, 컴포넌트 틀을 준비합니다.
 
+<img width="857" alt="스크린샷 2023-03-10 오전 12 18 41" src="https://user-images.githubusercontent.com/67543454/224069307-e0c420ea-5726-439a-90e9-a600ebe34dab.png">
+
+
 #### 2. storybook
 - 기본 컴포넌트를 스토리북에 등록합니다.
 
